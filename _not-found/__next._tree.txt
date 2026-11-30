@@ -1,4 +1,4 @@
 :HL["/moonwalk/_next/static/chunks/1o4l093on2yeq.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"2rg06mP4-3ai9iHp4iXb6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"B6wA4D3d7ukXm5dnjIVee","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
