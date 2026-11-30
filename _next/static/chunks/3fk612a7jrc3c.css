@@ -1,0 +1,3 @@
+.electric-border{isolation:isolate;position:relative}.electric-border__canvas{z-index:1;pointer-events:none;display:block;position:absolute}
+.lightning-container{width:100%;height:100%;display:block;position:relative}
+@font-face{font-family:summitFont;src:url(../media/ManufacturingConsent_Regular-s.p.0hi-qh3b7v6r1.ttf)format("truetype");font-display:swap;font-weight:400}@font-face{font-family:summitFont Fallback;src:local(Arial);ascent-override:116.72%;descent-override:36.08%;line-gap-override:0.0%;size-adjust:78.54%}._2cVNsG_className{font-family:summitFont,summitFont Fallback;font-weight:400}._2cVNsG_variable{--m-font-summit:"summitFont", "summitFont Fallback"}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <mask id="bite">
+      <rect width="200" height="200" fill="#fff"/>
+      <circle cx="130" cy="84" r="74" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="100" cy="100" r="76" fill="#fff" mask="url(#bite)"/>
+  <circle cx="158" cy="42" r="7" fill="#fff"/>
+  <path d="M170 62h14M177 55v14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
